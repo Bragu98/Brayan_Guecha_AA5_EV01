@@ -56,9 +56,10 @@ app.post('/login', (req, res) => {
 
     // Obtenemos los datos enviados desde Postman
     const { usuario, password } = req.body;
+    console.log(req.body)
 
     // Validamos si el usuario y contraseña coinciden
-    if (usuario === "admin" && password === "1234") {
+    if (usuario === "brayan_guecha" && password === "1234") {
 
         // Si son correctos, enviamos respuesta positiva
         res.json({
